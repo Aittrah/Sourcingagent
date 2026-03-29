@@ -16,7 +16,7 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         accent: "bg-accent text-accent-foreground hover:bg-orange-dark font-semibold shadow-md hover:shadow-lg transition-all",
-        heroOutline: "border-2 border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 font-semibold",
+        heroOutline: "border-2 border-primary-foreground/30 text-primary-foreground hover:bg-orange hover:text-orange-dark font-semibold",
         navCta: "bg-accent text-accent-foreground hover:bg-orange-dark font-semibold rounded-full",
       },
       size: {
@@ -35,7 +35,7 @@ const buttonVariants = cva(
 
 export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof buttonVariants> {
+  VariantProps<typeof buttonVariants> {
   asChild?: boolean;
 }
 

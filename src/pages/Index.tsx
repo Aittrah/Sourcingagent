@@ -3,6 +3,8 @@ import HeroSection from "@/components/HeroSection";
 import StatsSection from "@/components/StatsSection";
 import SolutionsSection from "@/components/SolutionsSection";
 import ServicesGrid from "@/components/ServicesGrid";
+import TrustedClients from "@/components/TrustedClients";
+import BusinessLicense from "@/components/BusinessLicense";
 import CTASection from "@/components/CTASection";
 
 const Index = () => {
@@ -12,6 +14,8 @@ const Index = () => {
       <StatsSection />
       <SolutionsSection />
       <ServicesGrid />
+      <TrustedClients />
+      <BusinessLicense />
       <CTASection />
     </Layout>
   );

@@ -12,7 +12,10 @@ const Footer = () => {
             <div className="flex items-center gap-2 mb-4">
               <img src={logo} alt="YSA" className="h-10 w-10 brightness-200" />
               <span className="font-display font-bold text-lg">
-                Yiwu<span className="text-orange">Sourcing</span>Agent
+                深圳优尼全球国际贸易有限公司
+                <br />
+                <span className="text-sm font-semibold text-primary-foreground/80">Shenzhen Uni Global International Trade Co., Ltd.</span>
+                <span className="text-orange block mt-1">优尼全球</span>
               </span>
             </div>
             <p className="text-primary-foreground/70 text-sm leading-relaxed mb-6">
@@ -24,13 +27,22 @@ const Footer = () => {
                 info@yiwusourcingagent.com
               </div>
               <div className="flex items-center gap-2">
-                <Phone className="h-4 w-4 text-orange" />
-                +86 159 0000 0000
+                <a href="https://wa.me/18680393310" target="_blank" rel="noreferrer" className="flex items-center gap-2 hover:text-orange transition-colors">
+                  <Phone className="h-4 w-4 text-orange" />
+                  <span>WhatsApp: +1 868 039 3310</span>
+                </a>
               </div>
-              <div className="flex items-center gap-2">
-                <MapPin className="h-4 w-4 text-orange" />
-                Yiwu, Zhejiang, China
-              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Office%20103-6%2C%20Building%2010%2C%20No.%20144%2C%20Donghuan%201st%20Road%2C%20Songhe%20Community%2C%20Longhua%20Street%2C%20Longhua%20District%2C%20Shenzhen" target="_blank" rel="noopener noreferrer" className="flex flex-col gap-1 text-sm hover:text-orange transition-colors group">
+                <div className="flex items-center gap-2">
+                  <MapPin className="h-4 w-4 text-orange group-hover:scale-110 transition-transform flex-shrink-0" />
+                  <span className="font-medium">地址 / Address</span>
+                </div>
+                <div className="ml-6 pl-1">
+                  深圳市龙华区龙华街道松和社区东环一路144号10栋103-6
+                  <br />
+                  <span className="text-primary-foreground/80">Office 103-6, Building 10, No. 144, Donghuan 1st Road, Songhe Community, Longhua Street, Longhua District, Shenzhen</span>
+                </div>
+              </a>
             </div>
           </div>
 
@@ -91,7 +103,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/10 mt-12 pt-8 text-center text-sm text-primary-foreground/50">
-          © {new Date().getFullYear()} YiwuSourcingAgent. All rights reserved.
+          © {new Date().getFullYear()} 深圳优尼全球国际贸易有限公司 (Shenzhen Uni Global International Trade Co., Ltd.). All rights reserved.
         </div>
       </div>
     </footer>
